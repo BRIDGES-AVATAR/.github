@@ -14,5 +14,5 @@ More information on PC3-AVATAR (including a video description by head of the pro
 
 ## What is to be available here
 
-In order to facilitate exchange on technical developments and / or scientific knowledge, some [tools](), but also [simulations]() and [observation data]() that have been used and / or produced within the project are to be listed and detailed [on an upcoming data catalog](https://github.com/BRIDGES-AVATAR/BRIDGES-AVATAR-catalog/). Although this list does not tend to be exhaustive, it aims to share the most useful pieces of information between the project members.
+In order to facilitate exchange on technical developments and / or scientific knowledge, some [tools](https://github.com/BRIDGES-AVATAR/pc3-catalogblob/main/README.md#PC3-tools), but also [simulations](https://github.com/BRIDGES-AVATAR/pc3-catalogblob/main/README.md#PC3-simulations) and [observation data](https://github.com/BRIDGES-AVATAR/pc3-catalogblob/main/README.md#PC3-observations) that have been used and / or produced within the project are to be listed and detailed [on an upcoming data catalog](https://github.com/BRIDGES-AVATAR/pc3-catalog/). Although this list does not tend to be exhaustive, it aims to share the most useful pieces of information between the project members.
 
